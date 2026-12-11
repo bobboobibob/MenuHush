@@ -1,0 +1,8 @@
+.DS_Store
+build/
+.build/
+.swiftpm/
+MenuHush.xcodeproj/
+xcuserdata/
+dist/
+LocalSigning.xcconfig
